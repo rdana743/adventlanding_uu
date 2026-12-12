@@ -31,7 +31,7 @@ a { color: inherit; }
   padding: 0;
 }
 .slot img { pointer-events: none; }
-.slot:is(h1, h2, p, span):not(.wish-message) { pointer-events: none; }
+.slot:is(h1, h2, p, span) { pointer-events: none; }
 
 .sr-only {
   position: absolute;
@@ -64,14 +64,6 @@ a { color: inherit; }
 }
 .school-cards { margin: 0; padding: 0; list-style: none; }
 
-.wish-message {
-  display: grid;
-  place-items: center;
-  text-align: center;
-  color: #fff;
-  font-size: clamp(13px, 1.15cqw, 18px);
-}
-.wish-message:empty { display: none; }
 .email {
   z-index: 1;
   border: 0;
@@ -94,7 +86,6 @@ dialog {
 dialog::backdrop { background: #030113c9; }
 dialog h2 { margin: 0.3rem 2rem 0.5rem 0; line-height: 1.15; }
 dialog p { color: #d3cbdf; }
-dialog ul { display: grid; gap: 0.5rem; padding-inline-start: 1.2rem; }
 dialog a { text-underline-offset: 0.2em; }
 .close {
   position: absolute;
@@ -130,4 +121,36 @@ dialog a { text-underline-offset: 0.2em; }
 @media (width < 900px) {
   .copy-strap-1 { opacity: 0.4; }
   .copy-footer-5 { opacity: 0.78; }
+}
+
+.action-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55em;
+  background: #fff;
+  color: #080518;
+  text-decoration: none;
+  white-space: nowrap;
+  font-size: clamp(14px, 1.25cqw, 24px);
+  line-height: 1;
+}
+.action-button:hover { background: #eee9ff; }
+.telegram-button {
+  color: #006cb4;
+  font-weight: 500;
+  font-size: clamp(11px, 1.02cqw, 19px);
+}
+.telegram-icon {
+  width: 1.95em;
+  height: 1.95em;
+  flex: 0 0 auto;
+}
+@media (width >= 900px) {
+  .task-calendar { font-size: clamp(9px, 0.9cqw, 17px); }
+}
+@media (width < 900px) {
+  .telegram-button { font-size: clamp(13px, 4.2cqw, 22px); }
+  .show-wishlist { font-size: clamp(15px, 5cqw, 26px); }
+  .hero-calendar .telegram-icon { position: absolute; right: 0.65em; }
 }

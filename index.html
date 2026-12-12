@@ -6,95 +6,100 @@
   <meta name="theme-color" content="#030113">
   <meta name="description" content="Новогодний адвент-календарь Universal University. Креативные задания, подарки от школ и вишлист обучения.">
   <title>Новогодний адвент-календарь · Universal University</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="layout.css">
-  <script src="main.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="layout.css?v=2">
+  <!-- Yandex.Metrika counter -->
+  <script>
+    (function(m,e,t,r,i,k,a){
+      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js', 'ym');
+
+    ym(53628034, 'init', {webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+  </script>
+  <!-- /Yandex.Metrika counter -->
+  <script src="main.js?v=2" defer></script>
 </head>
 <body>
+<noscript><img src="https://mc.yandex.ru/watch/53628034" style="position:absolute; left:-9999px;" alt=""></noscript>
 <div class="landing">
 <main>
-<section class="panel panel-1" id="about" aria-labelledby="hero-title">
-  <picture><source media="(width < 900px)" srcset="art/mobile-panel-1.webp 1x, art/mobile-panel-1@2x.webp 2x"><img src="art/desktop-panel-1.webp" alt="" class="backdrop" fetchpriority="high"></picture>
-  <header><a class="slot hit brand" href="https://u.university" target="_blank" rel="noopener"><span class="sr-only">Universal University</span></a><p class="slot copy-strap-1" ><img src="art/mobile-strap-1.svg" alt="" ><span class="sr-only">Университет креативных индустрий</span></p><nav aria-label="Разделы лендинга">
-<span aria-hidden="true" class="slot copy-nav-1" ><picture><source media="(width < 900px)" srcset="art/mobile-nav-1.svg"><img src="art/desktop-nav-1.svg" alt="" ></picture><span class="sr-only">Об адвенте</span></span><a class="slot hit menu-1" href="#about"><span class="sr-only">Об адвенте</span></a>
-<span aria-hidden="true" class="slot copy-nav-2" ><picture><source media="(width < 900px)" srcset="art/mobile-nav-2.svg"><img src="art/desktop-nav-2.svg" alt="" ></picture><span class="sr-only">Задания</span></span><a class="slot hit menu-2" href="#tasks"><span class="sr-only">Задания</span></a>
-<span aria-hidden="true" class="slot copy-nav-3" ><picture><source media="(width < 900px)" srcset="art/mobile-nav-3.svg"><img src="art/desktop-nav-3.svg" alt="" ></picture><span class="sr-only">Школы UU</span></span><a class="slot hit menu-3" href="#schools"><span class="sr-only">Школы UU</span></a>
-<span aria-hidden="true" class="slot copy-nav-4" ><picture><source media="(width < 900px)" srcset="art/mobile-nav-4.svg"><img src="art/desktop-nav-4.svg" alt="" ></picture><span class="sr-only">Вишлист</span></span><a class="slot hit menu-4" href="#wishlist"><span class="sr-only">Вишлист</span></a>
+<section class="panel panel-1" id="about" data-section="about" aria-labelledby="hero-title">
+  <picture><source media="(width < 900px)" srcset="art/mobile-panel-1.webp?v=2 1x, art/mobile-panel-1@2x.webp?v=2 2x"><img src="art/desktop-panel-1.webp" alt="" class="backdrop" fetchpriority="high"></picture>
+  <header><a class="slot hit brand" data-goal="logo_click" data-placement="header" href="https://u.university" target="_blank" rel="noopener"><span class="sr-only">Universal University</span></a><p class="slot copy-strap-1" ><img src="art/mobile-strap-1.svg" alt="" ><span class="sr-only">Университет креативных индустрий</span></p><nav aria-label="Разделы лендинга">
+<span aria-hidden="true" class="slot copy-nav-1" ><picture><source media="(width < 900px)" srcset="art/mobile-nav-1.svg"><img src="art/desktop-nav-1.svg" alt="" ></picture><span class="sr-only">Об адвенте</span></span><a class="slot hit menu-1" data-goal="nav_click" data-section="about" href="#about"><span class="sr-only">Об адвенте</span></a>
+<span aria-hidden="true" class="slot copy-nav-2" ><picture><source media="(width < 900px)" srcset="art/mobile-nav-2.svg"><img src="art/desktop-nav-2.svg" alt="" ></picture><span class="sr-only">Задания</span></span><a class="slot hit menu-2" data-goal="nav_click" data-section="tasks" href="#tasks"><span class="sr-only">Задания</span></a>
+<span aria-hidden="true" class="slot copy-nav-3" ><picture><source media="(width < 900px)" srcset="art/mobile-nav-3.svg"><img src="art/desktop-nav-3.svg" alt="" ></picture><span class="sr-only">Школы UU</span></span><a class="slot hit menu-3" data-goal="nav_click" data-section="schools" href="#schools"><span class="sr-only">Школы UU</span></a>
+<span aria-hidden="true" class="slot copy-nav-4" ><picture><source media="(width < 900px)" srcset="art/mobile-nav-4.svg"><img src="art/desktop-nav-4.svg" alt="" ></picture><span class="sr-only">Вишлист</span></span><a class="slot hit menu-4" data-goal="nav_click" data-section="wishlist" href="#wishlist"><span class="sr-only">Вишлист</span></a>
 </nav></header>
   <h1 class="slot copy-hero-1" id="hero-title"><picture><source media="(width < 900px)" srcset="art/mobile-hero-1.svg"><img src="art/desktop-hero-1.svg" alt="" ></picture><span class="sr-only">Новогодний адвент-календарь</span></h1>
-  <a class="slot hit hero-calendar" href="https://t.me/uuadvent_bot" target="_blank" rel="noopener"><span class="sr-only">Календарь в ТГ-боте</span></a>
+  <a class="slot hit action-button telegram-button hero-calendar" href="https://t.me/uuadvent_bot" target="_blank" rel="noopener" data-goal="bot_click" data-placement="hero"><span>Календарь в ТГ-боте</span><svg class="telegram-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#168BE0"/><path fill="#fff" d="M7.5 15.6l16.4-6.3c.75-.28 1.4.18 1.19 1.16l-2.8 13.16c-.19.94-.77 1.17-1.56.72l-4.27-3.15-2.05 1.98c-.23.23-.43.43-.87.43l.31-4.35 7.92-7.15c.34-.31-.08-.48-.54-.17l-9.78 6.15-4.22-1.32c-.92-.28-.94-.91.27-1.38z"/></svg></a>
   <p class="slot copy-benefits-1" ><picture><source media="(width < 900px)" srcset="art/mobile-benefits-1.svg"><img src="art/desktop-benefits-1.svg" alt="" ></picture><span class="sr-only">15 дней креативных заданий для твоего развития</span></p>
   <p class="slot copy-benefits-2" ><picture><source media="(width < 900px)" srcset="art/mobile-benefits-2.svg"><img src="art/desktop-benefits-2.svg" alt="" ></picture><span class="sr-only">9 школ и креативных индустрий</span></p>
   <p class="slot copy-benefits-3" ><picture><source media="(width < 900px)" srcset="art/mobile-benefits-3.svg"><img src="art/desktop-benefits-3.svg" alt="" ></picture><span class="sr-only">Подарки: мастер-классы, гайды, плейлисты и другие бонусы</span></p>
 </section>
-<section class="panel panel-2" id="tasks" aria-labelledby="tasks-title">
-  <picture><source media="(width < 900px)" srcset="art/mobile-panel-2.webp 1x, art/mobile-panel-2@2x.webp 2x"><img src="art/desktop-panel-2.webp" alt="" class="backdrop" loading="lazy" decoding="async"></picture>
+<section class="panel panel-2" id="tasks" data-section="tasks" aria-labelledby="tasks-title">
+  <picture><source media="(width < 900px)" srcset="art/mobile-panel-2.webp?v=2 1x, art/mobile-panel-2@2x.webp?v=2 2x"><img src="art/desktop-panel-2.webp?v=2" alt="" class="backdrop" loading="lazy" decoding="async"></picture>
   <h2 class="slot copy-tasks-1" id="tasks-title"><picture><source media="(width < 900px)" srcset="art/mobile-tasks-1.svg"><img src="art/desktop-tasks-1.svg" alt="" ></picture><span class="sr-only">Новые задания в ТГ-боте каждый день</span></h2>
   <ol class="sr-only"><li>Переходите в нашего бота</li><li>Выполняйте челленджи</li><li>Получайте подарки от школ</li></ol>
-  <a class="slot hit task-calendar" href="https://t.me/uuadvent_bot" target="_blank" rel="noopener"><span class="sr-only">Перейти к календарю</span></a>
+  <a class="slot hit action-button telegram-button task-calendar" href="https://t.me/uuadvent_bot" target="_blank" rel="noopener" data-goal="bot_click" data-placement="tasks"><span>Перейти к календарю</span><svg class="telegram-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#168BE0"/><path fill="#fff" d="M7.5 15.6l16.4-6.3c.75-.28 1.4.18 1.19 1.16l-2.8 13.16c-.19.94-.77 1.17-1.56.72l-4.27-3.15-2.05 1.98c-.23.23-.43.43-.87.43l.31-4.35 7.92-7.15c.34-.31-.08-.48-.54-.17l-9.78 6.15-4.22-1.32c-.92-.28-.94-.91.27-1.38z"/></svg></a>
 </section>
-<section class="panel panel-3" id="schools" aria-labelledby="schools-title">
-  <picture><source media="(width < 900px)" srcset="art/mobile-panel-3.webp 1x, art/mobile-panel-3@2x.webp 2x"><img src="art/desktop-panel-3.webp" alt="" class="backdrop" loading="lazy" decoding="async"></picture>
+<section class="panel panel-3" id="schools" data-section="schools" aria-labelledby="schools-title">
+  <picture><source media="(width < 900px)" srcset="art/mobile-panel-3.webp 1x, art/mobile-panel-3@2x.webp 2x"><img src="art/desktop-panel-3.webp?v=2" alt="" class="backdrop" loading="lazy" decoding="async"></picture>
   <h2 class="slot copy-schools-1" id="schools-title"><picture><source media="(width < 900px)" srcset="art/mobile-schools-1.svg"><img src="art/desktop-schools-1.svg" alt="" ></picture><span class="sr-only">Открывай креативные индустрии каждый день</span></h2>
   <ul class="school-cards" aria-label="Школы Universal University">
-<li><a class="slot hit school-1" href="https://march.ru/" target="_blank" rel="noopener"><span class="sr-only">Архитектурная школа МАРШ</span></a></li>
-<li><a class="slot hit school-2" href="https://educationschool.ru/" target="_blank" rel="noopener"><span class="sr-only">School of Education</span></a></li>
-<li><a class="slot hit school-3" href="https://scream.school/" target="_blank" rel="noopener"><span class="sr-only">Scream School</span></a></li>
-<li><a class="slot hit school-4" href="https://msca.ru/" target="_blank" rel="noopener"><span class="sr-only">Московская школа современного искусства</span></a></li>
-<li><a class="slot hit school-5" href="https://mctechnicum.ru/" target="_blank" rel="noopener"><span class="sr-only">Московский креативный техникум</span></a></li>
-<li><a class="slot hit school-6" href="https://britishdesign.ru/" target="_blank" rel="noopener"><span class="sr-only">Британская высшая школа дизайна</span></a></li>
-<li><a class="slot hit school-7" href="https://uteens.ru/" target="_blank" rel="noopener"><span class="sr-only">Uteens</span></a></li>
+<li><a class="slot hit school-1" data-goal="school_click" data-school="march" href="https://march.ru/"><span class="sr-only">Архитектурная школа МАРШ</span></a></li>
+<li><a class="slot hit school-2" data-goal="school_click" data-school="school_of_education" href="https://educationschool.ru/"><span class="sr-only">School of Education</span></a></li>
+<li><a class="slot hit school-3" data-goal="school_click" data-school="scream_school" href="https://scream.school/"><span class="sr-only">Scream School</span></a></li>
+<li><a class="slot hit school-4" data-goal="school_click" data-school="msca" href="https://msca.ru/"><span class="sr-only">Московская школа современного искусства</span></a></li>
+<li><a class="slot hit school-5" data-goal="school_click" data-school="mkt" href="https://mctechnicum.ru/"><span class="sr-only">Московский креативный техникум</span></a></li>
+<li><a class="slot hit school-6" data-goal="school_click" data-school="bhsad" href="https://britishdesign.ru/"><span class="sr-only">Британская высшая школа дизайна</span></a></li>
+<li><a class="slot hit school-7" data-goal="school_click" data-school="uteens" href="https://uteens.ru/"><span class="sr-only">Uteens</span></a></li>
 <li class="sr-only">Unika</li>
-<li><a class="slot hit school-9" href="https://moscowmusicschool.ru/" target="_blank" rel="noopener"><span class="sr-only">Московская школа музыки</span></a></li>
-<li><a class="slot hit school-10" href="https://moscowfilmschool.ru/" target="_blank" rel="noopener"><span class="sr-only">Московская школа кино</span></a></li>
+<li><a class="slot hit school-9" data-goal="school_click" data-school="mms" href="https://moscowmusicschool.ru/"><span class="sr-only">Московская школа музыки</span></a></li>
+<li><a class="slot hit school-10" data-goal="school_click" data-school="mfs" href="https://moscowfilmschool.ru/"><span class="sr-only">Московская школа кино</span></a></li>
 </ul>
-  <a class="slot hit schools-calendar" href="https://t.me/uuadvent_bot" target="_blank" rel="noopener"><span class="sr-only">Календарь в ТГ-боте</span></a>
+  <a class="slot hit action-button telegram-button schools-calendar" href="https://t.me/uuadvent_bot" target="_blank" rel="noopener" data-goal="bot_click" data-placement="schools"><span>Календарь в ТГ-боте</span><svg class="telegram-icon" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#168BE0"/><path fill="#fff" d="M7.5 15.6l16.4-6.3c.75-.28 1.4.18 1.19 1.16l-2.8 13.16c-.19.94-.77 1.17-1.56.72l-4.27-3.15-2.05 1.98c-.23.23-.43.43-.87.43l.31-4.35 7.92-7.15c.34-.31-.08-.48-.54-.17l-9.78 6.15-4.22-1.32c-.92-.28-.94-.91.27-1.38z"/></svg></a>
 </section>
-<section class="panel panel-4" id="wishlist" aria-labelledby="wish-title">
-  <picture><source media="(width < 900px)" srcset="art/mobile-panel-4.webp 1x, art/mobile-panel-4@2x.webp 2x"><img src="art/desktop-panel-4.webp" alt="" class="backdrop" loading="lazy" decoding="async"></picture>
+<section class="panel panel-4" id="wishlist" data-section="wishlist" aria-labelledby="wish-title">
+  <picture><source media="(width < 900px)" srcset="art/mobile-panel-4.webp?v=2 1x, art/mobile-panel-4@2x.webp?v=2 2x"><img src="art/desktop-panel-4.webp?v=2" alt="" class="backdrop" loading="lazy" decoding="async"></picture>
   <h2 class="slot copy-wish-1" id="wish-title"><picture><source media="(width < 900px)" srcset="art/mobile-wish-1.svg"><img src="art/desktop-wish-1.svg" alt="" ></picture><span class="sr-only">Соберите свой вишлист обучения</span></h2>
   <p class="slot copy-wish-2" ><picture><source media="(width < 900px)" srcset="art/mobile-wish-2.svg"><img src="art/desktop-wish-2.svg" alt="" ></picture><span class="sr-only">Выбери направления, которые хочется развивать в новом году — мы пришлем подборку подходящих программ и материалов.</span></p>
   <div role="group" aria-label="Направления обучения">
-<span class="slot copy-topics-1" aria-hidden="true"><picture><source media="(width < 900px)" srcset="art/mobile-topics-1.svg"><img src="art/desktop-topics-1.svg" alt="" ></picture><span class="sr-only">Дизайн и мода</span></span><button class="slot hit chip topic-1" type="button" aria-pressed="false" data-topic="1"><span class="sr-only">Дизайн и мода</span></button>
-<span class="slot copy-topics-2" aria-hidden="true"><picture><source media="(width < 900px)" srcset="art/mobile-topics-2.svg"><img src="art/desktop-topics-2.svg" alt="" ></picture><span class="sr-only">Кино и анимация</span></span><button class="slot hit chip topic-2" type="button" aria-pressed="false" data-topic="2"><span class="sr-only">Кино и анимация</span></button>
-<span class="slot copy-topics-3" aria-hidden="true"><picture><source media="(width < 900px)" srcset="art/mobile-topics-3.svg"><img src="art/desktop-topics-3.svg" alt="" ></picture><span class="sr-only">Музыка и саунд-дизайн</span></span><button class="slot hit chip topic-3" type="button" aria-pressed="false" data-topic="3"><span class="sr-only">Музыка и саунд-дизайн</span></button>
-<span class="slot copy-topics-4" aria-hidden="true"><picture><source media="(width < 900px)" srcset="art/mobile-topics-4.svg"><img src="art/desktop-topics-4.svg" alt="" ></picture><span class="sr-only">Архитектура</span></span><button class="slot hit chip topic-4" type="button" aria-pressed="false" data-topic="4"><span class="sr-only">Архитектура</span></button>
-<span class="slot copy-topics-5" aria-hidden="true"><picture><source media="(width < 900px)" srcset="art/mobile-topics-5.svg"><img src="art/desktop-topics-5.svg" alt="" ></picture><span class="sr-only">Современное искусство</span></span><button class="slot hit chip topic-5" type="button" aria-pressed="false" data-topic="5"><span class="sr-only">Современное искусство</span></button>
-<span class="slot copy-topics-6" aria-hidden="true"><picture><source media="(width < 900px)" srcset="art/mobile-topics-6.svg"><img src="art/desktop-topics-6.svg" alt="" ></picture><span class="sr-only">Разработка игр</span></span><button class="slot hit chip topic-6" type="button" aria-pressed="false" data-topic="6"><span class="sr-only">Разработка игр</span></button>
-<span class="slot copy-topics-7" aria-hidden="true"><picture><source media="(width < 900px)" srcset="art/mobile-topics-7.svg"><img src="art/desktop-topics-7.svg" alt="" ></picture><span class="sr-only">Образование</span></span><button class="slot hit chip topic-7" type="button" aria-pressed="false" data-topic="7"><span class="sr-only">Образование</span></button>
-<span class="slot copy-topics-8" aria-hidden="true"><picture><source media="(width < 900px)" srcset="art/mobile-topics-8.svg"><img src="art/desktop-topics-8.svg" alt="" ></picture><span class="sr-only">Программы для подростков</span></span><button class="slot hit chip topic-8" type="button" aria-pressed="false" data-topic="8"><span class="sr-only">Программы для подростков</span></button>
-<span class="slot copy-topics-9" aria-hidden="true"><picture><source media="(width < 900px)" srcset="art/mobile-topics-9.svg"><img src="art/desktop-topics-9.svg" alt="" ></picture><span class="sr-only">Креативные индустрии и бизнес</span></span><button class="slot hit chip topic-9" type="button" aria-pressed="false" data-topic="9"><span class="sr-only">Креативные индустрии и бизнес</span></button>
+<span class="slot copy-topics-1" aria-hidden="true"><picture><source media="(width < 900px)" srcset="art/mobile-topics-1.svg"><img src="art/desktop-topics-1.svg" alt="" ></picture><span class="sr-only">Дизайн и мода</span></span><button class="slot hit chip topic-1" type="button" aria-pressed="false" data-topic="design_fashion"><span class="sr-only">Дизайн и мода</span></button>
+<span class="slot copy-topics-2" aria-hidden="true"><picture><source media="(width < 900px)" srcset="art/mobile-topics-2.svg"><img src="art/desktop-topics-2.svg" alt="" ></picture><span class="sr-only">Кино и анимация</span></span><button class="slot hit chip topic-2" type="button" aria-pressed="false" data-topic="film_animation"><span class="sr-only">Кино и анимация</span></button>
+<span class="slot copy-topics-3" aria-hidden="true"><picture><source media="(width < 900px)" srcset="art/mobile-topics-3.svg"><img src="art/desktop-topics-3.svg" alt="" ></picture><span class="sr-only">Музыка и саунд-дизайн</span></span><button class="slot hit chip topic-3" type="button" aria-pressed="false" data-topic="music_sound"><span class="sr-only">Музыка и саунд-дизайн</span></button>
+<span class="slot copy-topics-4" aria-hidden="true"><picture><source media="(width < 900px)" srcset="art/mobile-topics-4.svg"><img src="art/desktop-topics-4.svg" alt="" ></picture><span class="sr-only">Архитектура</span></span><button class="slot hit chip topic-4" type="button" aria-pressed="false" data-topic="architecture"><span class="sr-only">Архитектура</span></button>
+<span class="slot copy-topics-5" aria-hidden="true"><picture><source media="(width < 900px)" srcset="art/mobile-topics-5.svg"><img src="art/desktop-topics-5.svg" alt="" ></picture><span class="sr-only">Современное искусство</span></span><button class="slot hit chip topic-5" type="button" aria-pressed="false" data-topic="contemporary_art"><span class="sr-only">Современное искусство</span></button>
+<span class="slot copy-topics-6" aria-hidden="true"><picture><source media="(width < 900px)" srcset="art/mobile-topics-6.svg"><img src="art/desktop-topics-6.svg" alt="" ></picture><span class="sr-only">Разработка игр</span></span><button class="slot hit chip topic-6" type="button" aria-pressed="false" data-topic="game_dev"><span class="sr-only">Разработка игр</span></button>
+<span class="slot copy-topics-7" aria-hidden="true"><picture><source media="(width < 900px)" srcset="art/mobile-topics-7.svg"><img src="art/desktop-topics-7.svg" alt="" ></picture><span class="sr-only">Образование</span></span><button class="slot hit chip topic-7" type="button" aria-pressed="false" data-topic="education"><span class="sr-only">Образование</span></button>
+<span class="slot copy-topics-8" aria-hidden="true"><picture><source media="(width < 900px)" srcset="art/mobile-topics-8.svg"><img src="art/desktop-topics-8.svg" alt="" ></picture><span class="sr-only">Программы для подростков</span></span><button class="slot hit chip topic-8" type="button" aria-pressed="false" data-topic="teen_programs"><span class="sr-only">Программы для подростков</span></button>
+<span class="slot copy-topics-9" aria-hidden="true"><picture><source media="(width < 900px)" srcset="art/mobile-topics-9.svg"><img src="art/desktop-topics-9.svg" alt="" ></picture><span class="sr-only">Креативные индустрии и бизнес</span></span><button class="slot hit chip topic-9" type="button" aria-pressed="false" data-topic="creative_business"><span class="sr-only">Креативные индустрии и бизнес</span></button>
 </div>
-  <span class="slot copy-next-1" aria-hidden="true"><picture><source media="(width < 900px)" srcset="art/mobile-next-1.svg"><img src="art/desktop-next-1.svg" alt="" ></picture><span class="sr-only">Далее</span></span>
-  <button class="slot hit show-wishlist" type="button"><span class="sr-only">Далее</span></button>
-  <p class="slot wish-message" role="status"></p>
+  <a class="slot hit action-button show-wishlist" href="https://t.me/uuadvent_bot" target="_blank" rel="noopener" data-goal="wishlist_next">Далее</a>
 </section>
 </main>
-<footer class="panel panel-5" aria-label="Universal University">
+<footer class="panel panel-5" data-section="footer" aria-label="Universal University">
   <picture><source media="(width < 900px)" srcset="art/mobile-panel-5.webp 1x, art/mobile-panel-5@2x.webp 2x"><img src="art/desktop-panel-5.webp" alt="" class="backdrop" loading="lazy" decoding="async"></picture>
-  <a class="slot hit footer-brand" href="https://u.university" target="_blank" rel="noopener"><span class="sr-only">Universal University</span></a>
-  <span aria-hidden="true" class="slot copy-footer-1" ><picture><source media="(width < 900px)" srcset="art/mobile-footer-1.svg"><img src="art/desktop-footer-1.svg" alt="" ></picture><span class="sr-only">Об университете</span></span><a class="slot hit about-uu" href="https://u.university/platform/" target="_blank" rel="noopener"><span class="sr-only">Об университете</span></a>
-  <span aria-hidden="true" class="slot copy-footer-2" ><picture><source media="(width < 900px)" srcset="art/mobile-footer-2.svg"><img src="art/desktop-footer-2.svg" alt="" ></picture><span class="sr-only">Школы UU</span></span><a class="slot hit uu-schools" href="#schools"><span class="sr-only">Школы UU</span></a>
-  <span aria-hidden="true" class="slot copy-footer-3" ><picture><source media="(width < 900px)" srcset="art/mobile-footer-3.svg"><img src="art/desktop-footer-3.svg" alt="" ></picture><span class="sr-only">Программы</span></span><a class="slot hit programs" href="https://u.university/courses/d/preparatory-programs/" target="_blank" rel="noopener"><span class="sr-only">Программы</span></a>
-  <a class="slot hit vk" href="https://vk.com/uumoscow" target="_blank" rel="noopener"><span class="sr-only">ВКонтакте</span></a>
-  <a class="slot hit telegram" href="https://t.me/uumoscow" target="_blank" rel="noopener"><span class="sr-only">Telegram</span></a>
-  <a class="slot hit youtube" href="https://www.youtube.com/channel/UCbe-zSKqQia0AKJ6FnlVbmw" target="_blank" rel="noopener"><span class="sr-only">YouTube</span></a>
-  <span aria-hidden="true" class="slot copy-footer-5" ><picture><source media="(width < 900px)" srcset="art/mobile-footer-5.svg"><img src="art/desktop-footer-5.svg" alt="" ></picture><span class="sr-only">Политика обработки данных</span></span><a class="slot hit policy" href="https://u.university/privacy-policy/" target="_blank" rel="noopener"><span class="sr-only">Политика обработки данных</span></a>
+  <a class="slot hit footer-brand" data-goal="logo_click" data-placement="footer" href="https://u.university" target="_blank" rel="noopener"><span class="sr-only">Universal University</span></a>
+  <span aria-hidden="true" class="slot copy-footer-1" ><picture><source media="(width < 900px)" srcset="art/mobile-footer-1.svg"><img src="art/desktop-footer-1.svg" alt="" ></picture><span class="sr-only">Об университете</span></span><a class="slot hit about-uu" data-goal="footer_link" data-link="about_uu" href="https://u.university/platform/" target="_blank" rel="noopener"><span class="sr-only">Об университете</span></a>
+  <span aria-hidden="true" class="slot copy-footer-2" ><picture><source media="(width < 900px)" srcset="art/mobile-footer-2.svg"><img src="art/desktop-footer-2.svg" alt="" ></picture><span class="sr-only">Школы UU</span></span><a class="slot hit uu-schools" data-goal="footer_link" data-link="uu_schools" href="#schools"><span class="sr-only">Школы UU</span></a>
+  <span aria-hidden="true" class="slot copy-footer-3" ><picture><source media="(width < 900px)" srcset="art/mobile-footer-3.svg"><img src="art/desktop-footer-3.svg" alt="" ></picture><span class="sr-only">Программы</span></span><a class="slot hit programs" data-goal="footer_link" data-link="programs" href="https://u.university/courses/d/preparatory-programs/" target="_blank" rel="noopener"><span class="sr-only">Программы</span></a>
+  <a class="slot hit vk" data-goal="social_click" data-network="vk" href="https://vk.com/uumoscow" target="_blank" rel="noopener"><span class="sr-only">ВКонтакте</span></a>
+  <a class="slot hit telegram" data-goal="social_click" data-network="telegram" href="https://t.me/uumoscow" target="_blank" rel="noopener"><span class="sr-only">Telegram</span></a>
+  <a class="slot hit youtube" data-goal="social_click" data-network="youtube" href="https://www.youtube.com/channel/UCbe-zSKqQia0AKJ6FnlVbmw" target="_blank" rel="noopener"><span class="sr-only">YouTube</span></a>
+  <span aria-hidden="true" class="slot copy-footer-5" ><picture><source media="(width < 900px)" srcset="art/mobile-footer-5.svg"><img src="art/desktop-footer-5.svg" alt="" ></picture><span class="sr-only">Политика обработки данных</span></span><a class="slot hit policy" data-goal="privacy_click" data-placement="footer" href="https://u.university/privacy-policy/" target="_blank" rel="noopener"><span class="sr-only">Политика обработки данных</span></a>
   <p class="slot copy-footer-4" ><picture><source media="(width < 900px)" srcset="art/mobile-footer-4.svg"><img src="art/desktop-footer-4.svg" alt="" ></picture><span class="sr-only">Подпишитесь на обновления</span></p>
-  <form class="newsletter"><label class="sr-only" for="email">Email</label><input id="email" class="slot email" type="email" autocomplete="email" maxlength="254" placeholder="Email" required><button class="slot hit email-submit" type="submit"><span class="sr-only">Подписаться на обновления</span></button></form>
+  <form class="newsletter ym-disable-submit"><label class="sr-only" for="email">Email</label><input id="email" class="slot email ym-disable-keys" type="email" autocomplete="email" maxlength="254" placeholder="Email" required><button class="slot hit email-submit" type="submit"><span class="sr-only">Подписаться на обновления</span></button></form>
 </footer>
 </div>
-<dialog id="wishlist-result" aria-labelledby="result-title">
-  <form method="dialog"><button class="close" type="submit" aria-label="Закрыть">×</button></form>
-  <h2 id="result-title">Ваш вишлист обучения</h2>
-  <p>Откройте программы по выбранным направлениям.</p>
-  <ul id="recommendations"></ul>
-</dialog>
 <dialog id="newsletter-info" aria-labelledby="newsletter-title">
   <form method="dialog"><button class="close" type="submit" aria-label="Закрыть">×</button></form>
   <h2 id="newsletter-title">Обновления Universal University</h2>
   <p>На новости университета можно подписаться в Telegram.</p>
-  <a class="dialog-link" href="https://t.me/uumoscow" target="_blank" rel="noopener">Открыть канал Universal University</a>
+  <a class="dialog-link" data-goal="newsletter_telegram" data-placement="newsletter" href="https://t.me/uumoscow" target="_blank" rel="noopener">Открыть канал Universal University</a>
 </dialog>
 </body>
 </html>

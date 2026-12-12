@@ -1,54 +1,77 @@
+const counterId = 53628034;
 const topicButtons = [...document.querySelectorAll('[data-topic]')];
-const next = document.querySelector('.show-wishlist');
-const message = document.querySelector('.wish-message');
-const result = document.querySelector('#wishlist-result');
-const list = document.querySelector('#recommendations');
 const newsletter = document.querySelector('.newsletter');
+const email = newsletter.querySelector('input[type="email"]');
 const newsletterInfo = document.querySelector('#newsletter-info');
 
-const programLinks = [
-  'https://britishdesign.ru/',
-  'https://moscowfilmschool.ru/',
-  'https://moscowmusicschool.ru/',
-  'https://march.ru/',
-  'https://msca.ru/',
-  'https://scream.school/',
-  'https://educationschool.ru/',
-  'https://uteens.ru/',
-  'https://u.university/courses/d/preparatory-programs/',
-];
+function track(event, params = {}) {
+  window.ym?.(counterId, 'reachGoal', `advent_${event}`, params);
+}
 
 for (const button of topicButtons) {
   button.addEventListener('click', () => {
-    const active = button.getAttribute('aria-pressed') === 'true';
-    button.setAttribute('aria-pressed', String(!active));
-    message.textContent = '';
+    const selected = button.getAttribute('aria-pressed') !== 'true';
+    button.setAttribute('aria-pressed', String(selected));
+    track('wishlist_topic', { topic: button.dataset.topic, action: selected ? 'select' : 'deselect' });
   });
 }
 
-next.addEventListener('click', () => {
-  const selected = topicButtons.filter(button => button.getAttribute('aria-pressed') === 'true');
-  if (selected.length === 0) {
-    message.textContent = 'Выберите хотя бы одно направление.';
-    topicButtons[0].focus({ preventScroll: true });
-    return;
-  }
+function trackLink(event) {
+  if (event.type === 'auxclick' && event.button !== 1) return;
+  const link = event.target.closest('a[data-goal]');
+  if (!link || event.defaultPrevented) return;
 
-  list.replaceChildren();
-  for (const button of selected) {
-    const item = document.createElement('li');
-    const link = document.createElement('a');
-    link.textContent = button.textContent.trim();
-    link.href = programLinks[Number(button.dataset.topic) - 1];
-    link.target = '_blank';
-    link.rel = 'noopener';
-    item.append(link);
-    list.append(item);
+  const { goal, ...params } = link.dataset;
+  if (goal === 'wishlist_next') {
+    const selected = topicButtons.filter(button => button.getAttribute('aria-pressed') === 'true');
+    params.topic_count = selected.length;
+    params.topics = selected.map(button => button.dataset.topic).join(',') || 'none';
   }
-  result.showModal();
+  track(goal, params);
+}
+
+document.addEventListener('click', trackLink);
+document.addEventListener('auxclick', trackLink);
+email.addEventListener('focus', () => track('newsletter_start'), { once: true });
+email.addEventListener('invalid', () => {
+  track('newsletter_invalid', { reason: email.validity.valueMissing ? 'empty' : 'invalid_format' });
 });
 
 newsletter.addEventListener('submit', event => {
   event.preventDefault();
   newsletterInfo.showModal();
+  track('newsletter_continue');
 });
+
+newsletterInfo.addEventListener('close', () => track('newsletter_close'));
+
+if ('IntersectionObserver' in window) {
+  const sectionViews = new IntersectionObserver((entries, observer) => {
+    for (const entry of entries) {
+      if (entry.intersectionRatio < 0.01) continue;
+      track('section_view', { section: entry.target.dataset.section });
+      observer.unobserve(entry.target);
+    }
+  }, { rootMargin: '0px 0px -15% 0px', threshold: 0.01 });
+
+  document.querySelectorAll('.panel[data-section]').forEach(section => sectionViews.observe(section));
+}
+
+const scrollThresholds = [25, 50, 75, 100];
+let nextThreshold = 0;
+
+function trackScrollDepth() {
+  const page = document.documentElement;
+  const scrollable = page.scrollHeight - page.clientHeight;
+  if (scrollable <= 0) return;
+
+  const depth = (window.scrollY + 1) / scrollable * 100;
+  while (scrollThresholds[nextThreshold] <= depth) {
+    track('scroll_depth', { percent: scrollThresholds[nextThreshold++] });
+  }
+  if (nextThreshold === scrollThresholds.length) {
+    window.removeEventListener('scroll', trackScrollDepth);
+  }
+}
+
+window.addEventListener('scroll', trackScrollDepth, { passive: true });
