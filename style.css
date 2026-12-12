@@ -160,3 +160,15 @@ dialog a { text-underline-offset: 0.2em; }
   .show-wishlist { font-size: clamp(15px, 5cqw, 26px); }
   .hero-calendar .telegram-icon { position: absolute; right: 0.65em; }
 }
+
+.mobile-social-icon { display: none; }
+@media (width < 900px) {
+  .mobile-social-icon {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 48%;
+    height: 48%;
+    margin: auto;
+  }
+}
