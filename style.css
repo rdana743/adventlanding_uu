@@ -121,6 +121,9 @@ footer nav { gap: 1.4em; margin-left: 3%; }
 .newsletter label { display: block; margin-bottom: .7em; }
 .email-box { display: flex; padding: .35em; background: #ffffff1f; border-radius: 999px; }
 .email-box input { flex: 1; min-width: 0; padding-left: 1em; background: transparent; border: 0; }
+.email-box:focus-within { outline: 1px solid #87829b; outline-offset: -1px; }
+.email-box input:focus { outline: none; }
+.email-box button:focus-visible { outline: 2px solid #c9c4da; outline-offset: -2px; }
 .email-submit, .close { border: 0; border-radius: 50%; background: #ffffff20; width: 2.6em; height: 2.6em; }
 .policy { position: absolute; left: 0; bottom: 1.8em; opacity: .65; font-size: .86em; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
