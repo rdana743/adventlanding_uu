@@ -54,7 +54,7 @@ if ('IntersectionObserver' in window) {
     }
   }, { rootMargin: '0px 0px -15% 0px', threshold: 0.01 });
 
-  document.querySelectorAll('.panel[data-section]').forEach(section => sectionViews.observe(section));
+  document.querySelectorAll('section[data-section], footer[data-section]').forEach(section => sectionViews.observe(section));
 }
 
 const scrollThresholds = [25, 50, 75, 100];
