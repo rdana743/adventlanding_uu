@@ -146,6 +146,12 @@ dialog a { text-underline-offset: 0.2em; }
   height: 1.95em;
   flex: 0 0 auto;
 }
+.show-wishlist .telegram-icon {
+  position: absolute;
+  inset-inline-end: 0.75em;
+  width: auto;
+  height: 62%;
+}
 @media (width >= 900px) {
   .task-calendar { font-size: clamp(9px, 0.9cqw, 17px); }
 }
