@@ -42,7 +42,7 @@ header nav { position: absolute; left: 50%; transform: translateX(-50%); gap: ca
 header nav a, footer a { white-space: nowrap; }
 header nav a:hover, footer nav a:hover, .policy:hover { text-decoration: underline; }
 header, footer { font-size: clamp(13px, 1.12vw, 21px); }
-.wordmark { display: block; font-size: 1.32em; line-height: .87; letter-spacing: -.055em; text-transform: uppercase; }
+.wordmark { display: block; width: clamp(95px, 8.15vw, 156px); height: auto; }
 .strap { display: none; }
 .hero { position: relative; text-align: center; padding: calc(458 * var(--unit)) 3% 0; }
 .hero-art { position: absolute; inset: 0 0 auto; height: calc(608 * var(--unit)); pointer-events: none; z-index: -1; overflow: hidden; }
@@ -138,7 +138,8 @@ dialog p { margin: 1em 0; }
   .landing { max-width: 520px; --unit: min(.277778vw, 1.44444px); }
   .landing::before { height: calc(520 * var(--unit)); background: linear-gradient(0deg,var(--night),transparent 30%), radial-gradient(ellipse at 10% 99%,#37448e 10%,#57218a 33%,transparent 56%), radial-gradient(ellipse at 94% 85%,#a02684,transparent 42%); }
   header { flex-direction: column; align-items: stretch; gap: calc(10 * var(--unit)); padding: 5.5% 4.45% 0; }
-  .wordmark { font-size: calc(17 * var(--unit)); }
+  .wordmark { width: calc(96 * var(--unit)); }
+  .footer-brand .wordmark { width: calc(106 * var(--unit)); }
   .strap { display: block; color: #a7a4ad; font-size: calc(10 * var(--unit)); margin-top: .3em; line-height: 1.12; }
   header nav { position: static; transform: none; justify-content: space-between; gap: .25em; font-size: calc(13 * var(--unit)); }
   .hero { padding: calc(323 * var(--unit)) 4.45% 0; }
