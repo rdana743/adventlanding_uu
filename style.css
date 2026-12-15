@@ -91,7 +91,6 @@ h1 { font-size: calc(62 * var(--unit)); line-height: 1.02; }
   width: 100%; display: flex; flex-direction: column; justify-content: flex-end;
   aspect-ratio: 243 / 280; padding: 6%; border-radius: inherit;
 }
-.school-cards a:hover { background: #ffffff10; }
 .school-cards img { display: block; margin: 0 auto auto; width: 96%; height: calc(194 * var(--unit)); object-fit: contain; }
 .school-cards strong { font-size: clamp(15px,1.9vw,36px); letter-spacing: -.055em; line-height: 1; }
 .school-6 strong, .school-10 strong { font-size: clamp(13px,1.35vw,25px); max-width: 10em; }
@@ -173,7 +172,7 @@ dialog p { margin: 1em 0; }
   .schools-calendar { display: none; }
   .wishlist { padding: calc(170 * var(--unit)) 4.45% calc(76 * var(--unit)); }
   .wishlist h2 { font-size: calc(35 * var(--unit)); }
-  .wishlist::before { inset: -40% 0 55%; background: url("assets/pink-edge.png") left 69% / 18% auto no-repeat, radial-gradient(ellipse at 40% 42%, #41427e 5%,#332052 41%, transparent 68%); }
+  .wishlist::before { inset: 0 0 15%; background: url("assets/pink-edge.png") left 69% / 18% auto no-repeat, radial-gradient(ellipse at 40% 42%, #41427e 5%,#332052 41%, transparent 68%); }
   .wishlist p { font-size: calc(16 * var(--unit)); line-height: 1.35; margin: 1em auto 0; max-width: 20em; }
   .topics { gap: calc(8 * var(--unit)); margin-top: calc(24 * var(--unit)); }
   .chip { font-size: calc(14 * var(--unit)); padding: 1.1em 1em; }
