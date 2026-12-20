@@ -19,6 +19,57 @@
     ym(53628034, 'init', {webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
   </script>
   <!-- /Yandex.Metrika counter -->
+  <!-- Mindbox: UU Advent -->
+  <script>
+    (function () {
+      if (window.uuAdventTracking) return;
+      window.uuAdventTracking = true;
+
+      window.mindbox = window.mindbox || function () {
+        window.mindbox.queue.push(arguments);
+      };
+      window.mindbox.queue = window.mindbox.queue || [];
+      window.mindbox('create', { endpointId: 'uuniversity.uuniversityWebsite' });
+
+      const utmFields = {
+        utm_source: 'utmsource',
+        utm_medium: 'medium',
+        utm_campaign: 'campaing', // Имя поля в Mindbox.
+        utm_content: 'content',
+        utm_term: 'term'
+      };
+
+      function send(operation, fields = {}) {
+        const customFields = { urlCourse: location.href, ...fields };
+        const query = new URLSearchParams(location.search);
+        for (const [parameter, field] of Object.entries(utmFields)) {
+          const value = query.get(parameter);
+          if (value && value.trim()) customFields[field] = value;
+        }
+        window.mindbox('async', { operation, data: { customerAction: { customFields } } });
+      }
+
+      function trackBotLink(event) {
+        if (event.type === 'auxclick' && event.button !== 1) return;
+        const link = event.target.closest('a[href]');
+        if (!link || event.defaultPrevented || link.hostname !== 't.me' ||
+            !/^\/uuadvent_bot\/?$/i.test(link.pathname)) return;
+
+        if (link.dataset.goal === 'wishlist_next') {
+          const selected = document.querySelectorAll('#wishlist [data-topic][aria-pressed="true"]');
+          send('Advent.Wishlist', { courseType: Array.from(selected, button => button.textContent.trim()) });
+          return;
+        }
+        send('Advent.BotClick', { formName: link.textContent.trim() });
+      }
+
+      document.addEventListener('click', trackBotLink);
+      document.addEventListener('auxclick', trackBotLink);
+      document.addEventListener('DOMContentLoaded', () => send('Advent.PageView'), { once: true });
+    })();
+  </script>
+  <script src="https://api.mindbox.ru/scripts/v1/tracker.js" async></script>
+  <!-- /Mindbox: UU Advent -->
   <script src="main.js?v=native1" defer></script>
 </head>
 <body>
